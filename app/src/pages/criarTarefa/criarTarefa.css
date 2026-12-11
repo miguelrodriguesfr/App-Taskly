@@ -1,0 +1,60 @@
+.tarefas {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  padding: 24px;
+  max-width: 440px;
+  margin: 0 auto;
+}
+
+.tarefas h1 {
+  width: 100%;
+  margin: 0 0 12px;
+  font-size: 24px;
+}
+
+.inputsTarefa {
+  width: 100%;
+}
+
+.inputsTarefa label {
+  display: block;
+  margin-bottom: 8px;
+}
+
+.inputsTarefa input,
+.inputsTarefa textarea {
+  width: 100%;
+  padding: 10px;
+  font: inherit;
+  color: #202124;
+  background: white;
+  border: 1px solid #777;
+  border-radius: 8px;
+}
+
+.inputsTarefa textarea {
+  min-height: 160px;
+  resize: vertical;
+}
+
+.inputsTarefa input:focus,
+.inputsTarefa textarea:focus {
+  outline: 2px solid #593493;
+  outline-offset: 2px;
+}
+
+
+.previaImagem {
+  width: 100%;
+  max-height: 220px;
+  object-fit: contain;
+  border-radius: 8px;
+}
+
+.inputsTarefa small {
+  display: block;
+  margin-top: 8px;
+  line-height: 1.4;
+}
