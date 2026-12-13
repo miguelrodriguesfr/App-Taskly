@@ -15,10 +15,10 @@ export default function Resumo({ tarefas }) {
       <IonContent>
         
         <div className="resumoAulas">
-          <h1>Suas aulas</h1>
+          <h1>Suas Tarefas</h1>
           <p>Os números acompanham os registros da lista.</p>
           <dl>
-            <div><dt>Total de aulas</dt><dd>{total}</dd></div>
+            <div><dt>Total de Tarefas</dt><dd>{total}</dd></div>
             <div><dt>Concluídas</dt><dd>{concluidas}</dd></div>
             <div><dt>Pendentes</dt><dd>{pendentes}</dd></div>
           </dl>

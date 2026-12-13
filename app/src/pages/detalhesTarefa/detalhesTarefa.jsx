@@ -8,7 +8,7 @@ import "./detalhesTarefa.css";
 export default function DetalhesTarefa({ tarefa, aoVoltar }) {
   return (
     <>
-      <Cabecalho nomePagina="Detalhes da aula" />
+      <Cabecalho nomePagina="Detalhes da Tarefa" />
       <IonContent>
         <section className="detalhesAula">
           
@@ -19,7 +19,7 @@ export default function DetalhesTarefa({ tarefa, aoVoltar }) {
           )}
           <h1>{tarefa.titulo}</h1>
           <p><strong>Quando:</strong> {tarefa.quando}</p>
-          <p>{tarefa.concluida ? "Aula concluída" : "Aula pendente"}</p>
+          <p>{tarefa.concluida ? "Tarefa concluída" : "Tarefa pendente"}</p>
           
           <h2>Descrição</h2>
           <p className="descricaoCompleta">{tarefa.descricao}</p>

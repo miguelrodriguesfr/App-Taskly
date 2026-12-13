@@ -32,7 +32,7 @@ export default function CriarTarefa({ aoCadastrar }) {
       <Cabecalho nomePagina="Criar Tarefa" />
       <IonContent>
         <div className="tarefas">
-          <h1>Nova aula</h1>
+          <h1>Nova Tarefa</h1>
           <div className="inputsTarefa">
             <label htmlFor="titulo">Título:</label>
             <input
@@ -63,7 +63,7 @@ export default function CriarTarefa({ aoCadastrar }) {
             <label htmlFor="descricao">Descrição:</label>
             <textarea
               id="descricao"
-              placeholder="Detalhes da aula"
+              placeholder="Detalhes da Tarefa"
               value={tarefa.descricao}
               onChange={e => setTarefa(anterior => ({
                 ...anterior,
@@ -73,7 +73,7 @@ export default function CriarTarefa({ aoCadastrar }) {
           </div>
           
           <div className="inputsTarefa">
-            <label htmlFor="imagem">Imagem da aula (opcional):</label>
+            <label htmlFor="imagem">Imagem da tarefa (opcional):</label>
             <input id="imagem" type="file" accept="image/*"
               onChange={handleImage} />
             <small>Escolha uma imagem pequena para salvar neste navegador.</small>
