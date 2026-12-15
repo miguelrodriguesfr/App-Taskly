@@ -1,3 +1,4 @@
+
 :root {
   --fundo-principal: #09050F;
   --fundo-secundario: #180426;
@@ -24,12 +25,7 @@ ion-app {
 }
 
 ion-content {
-  --background: linear-gradient(
-    135deg,
-    #09050F 0%,
-    #180426 50%,
-    #09050F 100%
-  );
+  --background: #09050F url("/fundo-taskly.png") center center / cover no-repeat;
   --color: var(--branco);
 }
 

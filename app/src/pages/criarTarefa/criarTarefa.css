@@ -11,7 +11,11 @@
 .tarefas h1 {
   width: 100%;
   margin: 0 0 12px;
-  font-size: 24px;
+  color: #FFFFFF;
+  font-size: 28px;
+  font-weight: 700;
+  text-align: center;
+  letter-spacing: 0.5px;
 }
 
 .inputsTarefa {
@@ -21,17 +25,20 @@
 .inputsTarefa label {
   display: block;
   margin-bottom: 8px;
+  color: #FFFFFF;
+  font-weight: 500;
 }
 
 .inputsTarefa input,
 .inputsTarefa textarea {
   width: 100%;
-  padding: 10px;
+  padding: 12px;
   font: inherit;
   color: #FFFFFF;
   background: rgba(0, 0, 0, 0.55);
-  border: 1px solid rgba(255, 255, 255, 0.15);
-  border-radius: 8px;
+  border: 1px solid rgba(168, 85, 247, 0.25);
+  border-radius: 10px;
+  transition: border-color 0.2s, box-shadow 0.2s;
 }
 
 .inputsTarefa textarea {
@@ -41,20 +48,30 @@
 
 .inputsTarefa input:focus,
 .inputsTarefa textarea:focus {
-  outline: 2px solid #593493;
-  outline-offset: 2px;
+  outline: none;
+  border-color: #A855F7;
+  box-shadow: 0 0 0 3px rgba(168, 85, 247, 0.12);
 }
 
-
-.previaImagem {
+.tarefas ion-button {
   width: 100%;
-  max-height: 220px;
-  object-fit: contain;
-  border-radius: 8px;
-}
-
-.inputsTarefa small {
-  display: block;
+  max-width: 260px;
+  height: 50px;
   margin-top: 8px;
-  line-height: 1.4;
+
+  --background: transparent;
+  --background-hover: rgba(168, 85, 247, 0.12);
+  --background-activated: rgba(168, 85, 247, 0.18);
+  --color: #FFFFFF;
+  --border-radius: 12px;
+  --box-shadow: none;
+
+  --border-style: solid;
+  --border-width: 1px;
+  --border-color: rgba(168, 85, 247, 0.35);
+
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
 }

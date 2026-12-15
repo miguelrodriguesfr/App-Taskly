@@ -1,12 +1,73 @@
+
 .item {
   display: flex;
   align-items: center;
   gap: 14px;
-  width: 100%;
-  padding: 20px 14px;
-  background: rgba(0, 0, 0, 0.65);
-  border-radius: 12px;
+  width: calc(100% - 32px);
+  margin: 10px 16px;
+  padding: 24px 18px;
+  background: rgba(0, 0, 0, 0.55);
+  border: 1px solid rgba(168, 85, 247, 0.16);
+  border-radius: 14px;
   color: #FFFFFF;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+}
+
+.secaoTarefas {
+  margin-top: 24px;
+}
+
+.tituloSecao {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 0 16px;
+  padding: 0 4px 8px;
+  border-bottom: 1px solid rgba(168, 85, 247, 0.25);
+}
+
+.tituloSecao h2 {
+  margin: 0;
+  color: #FFFFFF;
+  font-size: 19px;
+  font-weight: 600;
+}
+
+.tituloSecao span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 28px;
+  height: 28px;
+  padding: 0 8px;
+  border-radius: 20px;
+  background: rgba(168, 85, 247, 0.18);
+  color: #C084FC;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.secaoConcluidas {
+  margin-top: 36px;
+  margin-bottom: 24px;
+}
+
+.secaoConcluidas .tituloSecao {
+  border-bottom-color: rgba(74, 222, 128, 0.25);
+}
+
+.secaoConcluidas .tituloSecao span {
+  background: rgba(74, 222, 128, 0.15);
+  color: #4ADE80;
+}
+
+.mensagemSecao {
+  margin: 14px 16px;
+  padding: 16px;
+  color: rgba(255, 255, 255, 0.65);
+  font-size: 14px;
+  background: rgba(0, 0, 0, 0.30);
+  border-radius: 10px;
 }
 
 .checkConclusao {
@@ -15,7 +76,7 @@
   flex-shrink: 0;
   order: 2;
   margin: 0;
-  accent-color: #593493;
+  accent-color: #A855F7;
   cursor: pointer;
 }
 
@@ -38,7 +99,7 @@
 }
 
 .quandoAula {
-  color: #ffffff;
+  color: #FFFFFF;
   font-size: 14px;
 }
 
@@ -47,15 +108,22 @@
   line-height: 1.5;
 }
 
+.itemConcluido {
+  border-color: rgba(74, 222, 128, 0.18);
+}
+
 .itemConcluido h2 {
   text-decoration: line-through;
-  color: #ffffff;
+  color: #D1D5D1;
 }
 
 .itemConcluido .quandoAula {
-  color: #ffffff;
+  color: #B8C5BA;
 }
 
+.itemConcluido .checkConclusao {
+  accent-color: #4ADE80;
+}
 
 .abrirDetalhes {
   background: none;
@@ -72,6 +140,28 @@
   outline: 2px solid #593493;
 }
 
+/* Botão excluir tarefa */
+.excluirTarefa {
+  flex-shrink: 0;
+  padding: 8px 10px;
+  border: 1px solid rgba(255, 90, 90, 0.35);
+  border-radius: 8px;
+  background: rgba(180, 30, 30, 0.15);
+  color: #FF7777;
+  font-size: 13px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.excluirTarefa:hover {
+  background: rgba(180, 30, 30, 0.3);
+}
+
+.excluirTarefa:focus-visible {
+  outline: 2px solid #FF7777;
+  outline-offset: 2px;
+}
+
 ion-list {
   background: transparent !important;
   --background: transparent;
@@ -85,15 +175,4 @@ ion-item {
 
 ion-item::part(native) {
   background: transparent !important;
-}
-
-.item {
-  display: flex;
-  align-items: center;
-  gap: 14px;
-  width: 100%;
-  padding: 20px 14px;
-  background: rgba(0, 0, 0, 0.65);
-  border-radius: 12px;
-  color: #FFFFFF;
 }
